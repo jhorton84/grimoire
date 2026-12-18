@@ -50,6 +50,11 @@ Checked against the old code and screenshots:
 
 **Not in version 1** (good candidates later)
 - Format legality checks (Scryfall includes `legalities` on every card, so this is easy later)
+- **Commander mode** (first after launch): a 60-card / Commander switch on the deck. In Commander:
+  a commander + 99 cards, one copy of each card except basic lands, a "Make commander" button on
+  legendary creatures, searches kept to the commander's color identity (Scryfall's `id<=`), about
+  36–38 suggested lands, and the commander listed first when copying or printing. One commander at
+  first; Partner (two commanders + 98) later.
 - Importing deck text (paste "4 Lightning Bolt" lines to rebuild a deck), sideboards, prices,
   drag and drop, syncing decks across devices
 
@@ -214,4 +219,5 @@ Each milestone ends with something you can click.
 - **Branch name:** `main` (2026-12-17).
 - **Decks save automatically** after every change; there's no Save button. A new deck starts as "Untitled deck" and is renamed in place (2026-12-17).
 - **One deck, no saved decks list:** Print, Copy and Clear (with undo) replace New deck, All decks and covers (2026-12-18).
+- **Commander:** tips now, a full Commander mode right after launch (2026-12-18).
 - **Search runs on a Search button,** not as you type: set every filter, then search (2026-12-18).
